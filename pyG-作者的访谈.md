@@ -1,4 +1,3 @@
-## 作者的访谈.
 
 https://www.youtube.com/watch?v=lnvI8stkPOU
 
